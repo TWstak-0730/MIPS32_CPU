@@ -1,0 +1,297 @@
+# run -all
+# Execute code_stall_lw program......
+# time = 6
+# CLOCK = 1, RESET = 0
+# IF: pc = 00003000, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 15
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003004, instruction = 3c100000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 25
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003008, instruction = 36100014
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 10, GPR.a = 00000000, GPR.b = fffff4f2
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 35
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000300c, instruction = 8e080000
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 10, GPR.a = fffff4f2, GPR.b = fffff4f2
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 00, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 45
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003010, instruction = 01004820
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 08, GPR.a = fffff4f2, GPR.b = fffffa93
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 00, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 55
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003014, instruction = ae0dfff0
+# ID(GPR READ): GPR.rs = 08, GPR.rt = 00, GPR.a = fffffa93, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 10, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 65
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003014, instruction = ae0dfff0
+# ID(GPR READ): GPR.rs = 08, GPR.rt = 00, GPR.a = fffffa93, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 10, GPR.data_write = 00000014
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 75
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003018, instruction = 01ac5020
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 0d, GPR.a = 00000014, GPR.b = fffff0fa
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 08, GPR.data_write = fffffeee
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 85
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000301c, instruction = 8e0a0004
+# ID(GPR READ): GPR.rs = 0d, GPR.rt = 0c, GPR.a = fffff0fa, GPR.b = 00000101
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 95
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003020, instruction = 004a6820
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 0a, GPR.a = 00000014, GPR.b = 0000012d
+# MEM: DM.mem_write = 1, DM.address = 00000004, DM.data_in = fffff0fa
+# WB: GPR.regwrite = 1, GPR.num_write = 09, GPR.data_write = fffffeee
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 105
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003024, instruction = 8e0e0008
+# ID(GPR READ): GPR.rs = 02, GPR.rt = 0a, GPR.a = fffff894, GPR.b = 0000012d
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 115
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003024, instruction = 8e0e0008
+# ID(GPR READ): GPR.rs = 02, GPR.rt = 0a, GPR.a = fffff894, GPR.b = 0000012d
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0a, GPR.data_write = fffff1fb
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 125
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003028, instruction = 21ae0005
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 0e, GPR.a = 00000014, GPR.b = 00000375
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0a, GPR.data_write = fffff835
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 135
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000302c, instruction = 8e0f000c
+# ID(GPR READ): GPR.rs = 0d, GPR.rt = 0e, GPR.a = fffff0fa, GPR.b = 00000375
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 145
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000302c, instruction = 8e0f000c
+# ID(GPR READ): GPR.rs = 0d, GPR.rt = 0e, GPR.a = fffff0fa, GPR.b = 00000375
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0d, GPR.data_write = fffff0c9
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 155
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003030, instruction = 00cf0018
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 0f, GPR.a = 00000014, GPR.b = 00000b44
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0e, GPR.data_write = 0000058a
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 165
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003034, instruction = 0000c012
+# ID(GPR READ): GPR.rs = 06, GPR.rt = 0f, GPR.a = 00000796, GPR.b = 00000b44
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 175
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003034, instruction = 0000c012
+# ID(GPR READ): GPR.rs = 06, GPR.rt = 0f, GPR.a = 00000796, GPR.b = 00000b44
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0e, GPR.data_write = fffff0ff
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 185
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003038, instruction = ae00ffec
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0f, GPR.data_write = 00000754
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 195
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000303c, instruction = 8e10ffec
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 00, GPR.a = 00000014, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 205
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003040, instruction = ae03000c
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 10, GPR.a = 00000014, GPR.b = 00000014
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 1, HILO.data_hi = 00000000, HILO.data_lo = 00379738
+# ------------------------------------
+# time = 215
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003044, instruction = 00000000
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 03, GPR.a = 00000014, GPR.b = 000001e0
+# MEM: DM.mem_write = 1, DM.address = 00000000, DM.data_in = 00000000
+# WB: GPR.regwrite = 1, GPR.num_write = 18, GPR.data_write = 00379738
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 225
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003044, instruction = 00000000
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 03, GPR.a = 00000014, GPR.b = 000001e0
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 235
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003048, instruction = 8e000004
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 10, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 245
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000304c, instruction = 200b0005
+# ID(GPR READ): GPR.rs = 10, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 1, DM.address = 0000000c, DM.data_in = 000001e0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 255
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003050, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 0b, GPR.a = 00000000, GPR.b = fffff025
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 0
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 265
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003054, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 00, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 275
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003058, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 00, GPR.data_write = fffff0fa
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 285
+# CLOCK = 1, RESET = 1
+# IF: pc = 0000305c, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 0b, GPR.data_write = 00000005
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 295
+# CLOCK = 1, RESET = 1
+# IF: pc = 00003060, instruction = 00000000
+# ID(GPR READ): GPR.rs = 00, GPR.rt = 00, GPR.a = 00000000, GPR.b = 00000000
+# MEM: DM.mem_write = 0
+# WB: GPR.regwrite = 1, GPR.num_write = 00, GPR.data_write = 00000000
+# WB: HILO.regwrite = 0
+# ------------------------------------
+# time = 305
+# Result: ------------------------------- gpr data -------------------------------
+# gp_registers[ 1] = 00000187
+# gp_registers[ 2] = fffff894
+# gp_registers[ 3] = 000001e0
+# gp_registers[ 4] = 00000784
+# gp_registers[ 5] = fffffceb
+# gp_registers[ 6] = 00000796
+# gp_registers[ 7] = fffffcd2
+# gp_registers[ 8] = fffffeee
+# gp_registers[ 9] = fffffeee
+# gp_registers[10] = fffff835
+# gp_registers[11] = 00000005
+# gp_registers[12] = 00000101
+# gp_registers[13] = fffff0c9
+# gp_registers[14] = fffff0ff
+# gp_registers[15] = 00000754
+# gp_registers[16] = 00000000
+# gp_registers[17] = 000001b6
+# gp_registers[18] = 00000996
+# gp_registers[19] = 000005fe
+# gp_registers[20] = fffff228
+# gp_registers[21] = 00000f07
+# gp_registers[22] = 00000d68
+# gp_registers[23] = fffffafd
+# gp_registers[24] = 00379738
+# gp_registers[25] = 0000098a
+# gp_registers[26] = fffffe1f
+# gp_registers[27] = fffffab1
+# gp_registers[28] = fffffce5
+# gp_registers[29] = fffff8b2
+# gp_registers[30] = 00000733
+# gp_registers[31] = fffffea8
+# Result: ------------------------------- hilo-reg data -------------------------------
+# hi_reg = 00000000, lo_reg = 00379738
+# Result: ------------------------------- dm data -------------------------------
+# data_memory[ 0] = 00000000
+# data_memory[ 1] = fffff0fa
+# data_memory[ 2] = fffffc47
+# data_memory[ 3] = 000001e0
+# data_memory[ 4] = fffffc23
+# data_memory[ 5] = fffffeee
+# data_memory[ 6] = fffff835
+# data_memory[ 7] = 0000058a
+# data_memory[ 8] = 00000754
+# data_memory[ 9] = 00000348
+# data_memory[10] = 0000010d
+# data_memory[11] = 00000704
+# data_memory[12] = fffffc76
+# data_memory[13] = fffffeba
+# data_memory[14] = fffff829
+# ** Note: $finish : pipeline_tb.v(318)
+# Time: 3050 ns Iteration: 1 Instance: /cpu_tb
+# End time: 13:11:12 on May 29,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
